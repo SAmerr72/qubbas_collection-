@@ -5,6 +5,13 @@ import { Heart, Search, ShoppingBag, User } from "lucide-react";
 import { navLinks } from "@/lib/data/site-content";
 
 export function Navbar() {
+  const iconActions = [
+    { icon: Search, label: "Search" },
+    { icon: Heart, label: "Wishlist" },
+    { icon: User, label: "Account" },
+    { icon: ShoppingBag, label: "Cart" },
+  ];
+
   return (
     <header className="glass fixed inset-x-4 top-4 z-50 rounded-2xl px-5 py-3 md:inset-x-10">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4">
@@ -23,10 +30,10 @@ export function Navbar() {
           ))}
         </nav>
         <div className="flex items-center gap-2 text-white/80">
-          {[Search, Heart, User, ShoppingBag].map((Icon, idx) => (
+          {iconActions.map(({ icon: Icon, label }) => (
             <button
-              key={idx}
-              aria-label="action"
+              key={label}
+              aria-label={label}
               className="rounded-full border border-white/15 p-2 transition hover:border-[#C9A84C] hover:text-[#C9A84C]"
             >
               <Icon size={16} />

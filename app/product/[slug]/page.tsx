@@ -25,7 +25,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
         </div>
         <article className="glass rounded-2xl p-5">
           <h1 className="text-3xl text-[#F7F4EE]">{product.name}</h1>
-          <p className="mt-2 text-[#C9A84C] text-2xl">${product.price}</p>
+          <p className="mt-2 text-2xl text-[#C9A84C]">${product.price}</p>
           <p className="mt-4 text-white/70">{product.description}</p>
           <div className="mt-5 flex gap-3">
             <Button>Add to Cart</Button>

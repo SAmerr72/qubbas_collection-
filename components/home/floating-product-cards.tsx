@@ -19,7 +19,7 @@ export function FloatingProductCards() {
           <motion.div
             key={product.id}
             animate={{ y: [0, -8, 0] }}
-            transition={{ duration: 4 + idx, repeat: Number.POSITIVE_INFINITY, ease: "easeInOut" }}
+            transition={{ duration: 4 + idx, repeat: Infinity, ease: "easeInOut" }}
             className={`glass pointer-events-auto absolute w-56 rounded-2xl p-4 ${positions[idx]}`}
           >
             <div className="mb-3 h-24 rounded-xl bg-gradient-to-br from-[#242424] via-[#1a1a1a] to-[#0d0d0d]" />
